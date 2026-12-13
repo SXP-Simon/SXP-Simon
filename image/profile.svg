@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 242" role="img" aria-labelledby="title">
+  <title id="title">Helian Nuits · 夜之向日葵</title>
+  <style>
+    text {
+      font-family: "Songti SC", "Yu Mincho", "Noto Serif SC", SimSun, serif;
+      text-anchor: middle;
+    }
+    .name { font: 78px "Times New Roman", "Liberation Serif", serif; fill: #242d40 }
+    .night { font-style: italic; fill: #415e83 }
+    .caption { font-size: 19px; letter-spacing: 13px; fill: #536781 }
+    .reply { opacity: 0 }
+    .margin { font-size: 17px; letter-spacing: 6px; fill: #486e9a; opacity: .32 }
+    .soft { opacity: .48 }
+    @media (prefers-color-scheme: dark) {
+      .name { fill: #f0eee9 }
+      .night { fill: #b6cff1 }
+      .caption { fill: #a6bcd5 }
+      .margin { fill: #a6ccfa }
+    }
+    @media (max-width: 540px) {
+      .caption { font-size: 26px }
+      .margin { font-size: 21px }
+    }
+    @media (prefers-reduced-motion: no-preference) {
+      .name { animation: breathe 8s ease-in-out infinite }
+      .memory, .reply { animation: turn 16s ease-in-out infinite }
+      .reply { animation-delay: -8s }
+      .margin text { animation: float 16s ease-in-out infinite }
+      .margin text:nth-child(even) { animation-delay: -6s }
+      .margin text:nth-child(3n) { animation-delay: -11s }
+    }
+    @keyframes breathe {
+      0%, 100% { opacity: 1; letter-spacing: 1px }
+      50% { opacity: .82; letter-spacing: 3px }
+    }
+    @keyframes turn {
+      0%, 35%, 100% { opacity: 1; transform: translateY(0) }
+      47%, 50% { opacity: 0; transform: translateY(-5px) }
+      51%, 85% { opacity: 0; transform: translateY(5px) }
+    }
+    @keyframes float {
+      0%, 100% { opacity: .12; transform: translateY(9px) }
+      45% { opacity: 1; transform: translateY(-4px) }
+      82% { opacity: 0; transform: translateY(-18px) }
+    }
+  </style>
+
+  <g class="margin" aria-hidden="true" lang="ja">
+    <text x="103" y="138">いつか</text>
+    <text x="229" y="58">空</text>
+    <text x="159" y="205" class="soft">夢</text>
+    <text x="776" y="64" class="soft">言葉</text>
+    <text x="869" y="115"><tspan>明</tspan><tspan x="869" dy="25">日</tspan></text>
+    <text x="733" y="199">きみ</text>
+  </g>
+
+  <text class="name" x="480" y="132">Helian <tspan class="night">Nuits</tspan></text>
+  <g class="caption">
+    <text class="memory" x="486" y="185">夜之向日葵</text>
+    <text class="reply" x="486" y="185" lang="ja">幸福に生きよ。</text>
+  </g>
+</svg>

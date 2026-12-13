@@ -1,0 +1,41 @@
+name: Profile stats
+
+on:
+  schedule:
+    - cron: '23 3 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'README.md'
+      - '.github/workflows/profile-stats.yml'
+      - 'scripts/update-metrics.mjs'
+      - 'scripts/metrics.mjs'
+      - 'image/panache.svg'
+      - 'image/digest.svg'
+      - 'image/metrics-compact.svg'
+      - 'image/metrics.svg'
+
+permissions:
+  contents: write
+
+concurrency: profile-stats
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - name: Refresh contributions, public metrics and releases
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node scripts/update-metrics.mjs
+      - name: Commit profile updates
+        run: |
+          git add README.md image/metrics.svg image/metrics-compact.svg image/panache.svg image/digest.svg
+          if git diff --cached --quiet; then exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Refresh public profile stats"
+          git push
