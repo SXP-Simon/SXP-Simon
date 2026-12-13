@@ -1,19 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 960 242" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 242" role="img" aria-labelledby="title">
   <title id="title">Helian Nuits · 夜之向日葵</title>
   <style>
     text {
       font-family: "Songti SC", "Yu Mincho", "Noto Serif SC", SimSun, serif;
       text-anchor: middle;
     }
-    .name { fill: #242d40 }
-    .name text {
+    .name {
       font: 78px "Times New Roman", "Liberation Serif", serif;
-      transform-box: fill-box;
-      transform-origin: center;
+      letter-spacing: 1.5px;
+      fill: #242d40;
     }
-    .night { fill: #415e83 }
-    .night text { font-style: italic }
-    .ghost { opacity: 0 }
+    .night { font-style: italic; fill: #415e83 }
     .caption { font-size: 19px; letter-spacing: 13px; fill: #536781 }
     .reply { opacity: 0 }
     .margin { font-size: 17px; letter-spacing: 6px; fill: #486e9a; opacity: .32 }
@@ -29,38 +26,32 @@
       .margin { font-size: 21px }
     }
     @media (prefers-reduced-motion: no-preference) {
-      .name text { animation: ripple 4s ease-in-out infinite }
-      .ghost { animation: misprint 6s steps(1) infinite }
+      .name tspan { animation: echo 8s ease-in-out infinite }
+      .name .night { animation-delay: -4s }
       .memory, .reply { animation: turn 16s ease-in-out infinite }
       .reply { animation-delay: -8s }
       .margin text { animation: float 16s ease-in-out infinite }
       .margin text:nth-child(even) { animation-delay: -6s }
       .margin text:nth-child(3n) { animation-delay: -11s }
     }
-    /* Each letter separates into two colours only at the crest. */
-    @keyframes ripple {
-      0%, 100% { transform: translateY(4px) rotate(1deg) }
-      27%, 63% { text-shadow: -1px 0 transparent, 1px 0 transparent }
-      45% {
-        transform: translateY(-6px) rotate(-3deg);
-        text-shadow: -4px 1px #51efff, 4px -1px #ff6baf;
+    /* One soft colour split per word, four seconds apart. The type stays still. */
+    @keyframes echo {
+      0%, 16%, 21%, 100% {
+        text-shadow: 0 0 rgba(79, 209, 232, 0), 0 0 rgba(239, 112, 161, 0);
       }
-      79% { transform: translateY(2px) rotate(2deg) }
-    }
-    @keyframes misprint {
-      0%, 49%, 100% { opacity: 0 }
-      47% { opacity: .72; transform: translateX(-5px) }
-      48% { opacity: .54; transform: translateX(3px) }
+      17.5%, 18.5% {
+        text-shadow: -2.8px .5px rgba(79, 209, 232, .82), 2.8px -.5px rgba(239, 112, 161, .74);
+      }
     }
     @keyframes turn {
       0%, 35%, 100% { opacity: 1; transform: translateY(0) }
-      47%, 50% { opacity: 0; transform: translateY(-5px) }
-      51%, 85% { opacity: 0; transform: translateY(5px) }
+      47%, 50% { opacity: 0; transform: translateY(-2px) }
+      51%, 85% { opacity: 0; transform: translateY(2px) }
     }
     @keyframes float {
-      0%, 100% { opacity: .12; transform: translateY(9px) }
-      45% { opacity: 1; transform: translateY(-4px) }
-      82% { opacity: 0; transform: translateY(-18px) }
+      0%, 100% { opacity: .12; transform: translateY(4px) }
+      45% { opacity: 1; transform: translateY(-1px) }
+      82% { opacity: 0; transform: translateY(-8px) }
     }
   </style>
 
@@ -73,31 +64,7 @@
     <text x="733" y="199">きみ</text>
   </g>
 
-  <clipPath id="slices">
-    <rect x="262" y="91" width="436" height="4"/>
-    <rect x="262" y="119" width="436" height="2"/>
-  </clipPath>
-  <g transform="rotate(-1.8 480 108)" aria-hidden="true">
-    <g id="letters" class="name">
-      <text x="295" y="129" style="animation-delay: -2.00s">H</text>
-      <text x="343" y="134" style="animation-delay: -1.83s">e</text>
-      <text x="373" y="131" style="animation-delay: -1.66s">l</text>
-      <text x="396" y="133" style="animation-delay: -1.49s">i</text>
-      <text x="426" y="132" style="animation-delay: -1.32s">a</text>
-      <text x="465" y="134" style="animation-delay: -1.15s">n</text>
-      <g class="night">
-        <text x="536" y="131" style="animation-delay: -0.98s">N</text>
-        <text x="586" y="134" style="animation-delay: -0.81s">u</text>
-        <text x="618" y="130" style="animation-delay: -0.64s">i</text>
-        <text x="641" y="133" style="animation-delay: -0.47s">t</text>
-        <text x="669" y="130" style="animation-delay: -0.30s">s</text>
-      </g>
-    </g>
-    <g class="ghost" clip-path="url(#slices)">
-      <use xlink:href="#letters" x="3" stroke="#ff6baf" stroke-width="2"/>
-      <use xlink:href="#letters" x="-3" stroke="#51efff" stroke-width="2"/>
-    </g>
-  </g>
+  <text class="name" x="480" y="132"><tspan>Helian</tspan> <tspan class="night">Nuits</tspan></text>
   <g class="caption">
     <text class="memory" x="486" y="185">夜之向日葵</text>
     <text class="reply" x="486" y="185" lang="ja">幸福に生きよ。</text>
