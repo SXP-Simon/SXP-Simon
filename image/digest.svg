@@ -78,7 +78,7 @@
   </g>
   <path class="rule" d="M19 126H311"/>
   <text x="19" y="163" class="name">Group Analysis</text>
-  <text id="release" class="version" x="310" y="161">v6.1.1</text>
+  <text id="release" class="version" x="310" y="161">v6.2.1</text>
   <text x="20" y="189" class="note">Daily chat reports for AstrBot</text>
   <!-- Public report headers from SXP-Simon/astrbot_plugin_qq_group_daily_analysis
        32eb1845c37db998d73a917dc7e9857025aefd69 / assets/

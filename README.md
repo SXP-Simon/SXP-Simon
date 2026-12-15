@@ -41,7 +41,7 @@
     <!-- contributions:start -->
     <tr>
       <td><a href="https://github.com/AstrBotDevs/AstrBot"><img src="https://raw.githubusercontent.com/AstrBotDevs/AstrBot/HEAD/docs/public/favicon.svg" width="20" height="20" align="absmiddle" alt=""> &nbsp;AstrBotDevs/<wbr><strong>AstrBot</strong></a></td>
-      <td align="right">48.4k</td>
+      <td align="right">48.5k</td>
       <td align="right"><a href="https://github.com/AstrBotDevs/AstrBot/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">14</a></td>
       <td align="right"><a href="https://github.com/AstrBotDevs/AstrBot/issues?q=is%3Aissue+author%3ASXP-Simon">9</a></td>
       <td align="right"><a href="https://github.com/AstrBotDevs/AstrBot/commits/?author=SXP-Simon">15</a></td>
@@ -87,6 +87,13 @@
       <td align="right"><a href="https://github.com/hust-open-atom-club/open-source-deadlines/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">3</a></td>
       <td align="right"><a href="https://github.com/hust-open-atom-club/open-source-deadlines/issues?q=is%3Aissue+author%3ASXP-Simon">3</a></td>
       <td align="right"><a href="https://github.com/hust-open-atom-club/open-source-deadlines/commits/?author=SXP-Simon">4</a></td>
+    </tr>
+    <tr>
+      <td><a href="https://github.com/Prism-Shadow/penguin-harness"><img src="https://raw.githubusercontent.com/Prism-Shadow/penguin-harness/HEAD/plugins/goal/icon.svg" width="20" height="20" align="absmiddle" alt=""> &nbsp;Prism-Shadow/<wbr><strong>penguin-harness</strong></a></td>
+      <td align="right">3.9k</td>
+      <td align="right"><a href="https://github.com/Prism-Shadow/penguin-harness/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
+      <td align="right">0</td>
+      <td align="right"><a href="https://github.com/Prism-Shadow/penguin-harness/commits/?author=SXP-Simon">1</a></td>
     </tr>
     <tr>
       <td><a href="https://github.com/Saramanda9988/LunaBox"><img src="https://raw.githubusercontent.com/Saramanda9988/LunaBox/HEAD/apps/desktop/darwin/appicon.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;Saramanda9988/<wbr><strong>LunaBox</strong></a></td>
@@ -167,16 +174,9 @@
     </tr>
     <tr>
       <td><a href="https://github.com/pingdotgg/t3code"><img src="https://raw.githubusercontent.com/pingdotgg/t3code/HEAD/apps/web/public/favicon-32x32.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;pingdotgg/<wbr><strong>t3code</strong></a></td>
-      <td align="right">100.4k</td>
+      <td align="right">101.8k</td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/pingdotgg/t3code/issues?q=is%3Aissue+author%3ASXP-Simon">1</a></td>
-      <td align="right">0</td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/Predidit/Kazumi"><img src="https://raw.githubusercontent.com/Predidit/Kazumi/HEAD/assets/images/logo/logo_ios.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;Predidit/<wbr><strong>Kazumi</strong></a></td>
-      <td align="right">46.1k</td>
-      <td align="right">0</td>
-      <td align="right"><a href="https://github.com/Predidit/Kazumi/issues?q=is%3Aissue+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
     </tr>
     <!-- contributions:end -->
