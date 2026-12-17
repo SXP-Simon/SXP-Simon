@@ -62,14 +62,14 @@
     </tr>
     <tr>
       <td><a href="https://github.com/bggRGjQaUbCoE/PiliPlus"><img src="https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/HEAD/assets/images/logo/logo.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;bggRGjQaUbCoE/<wbr><strong>PiliPlus</strong></a></td>
-      <td align="right">22.2k</td>
+      <td align="right">22.3k</td>
       <td align="right"><a href="https://github.com/bggRGjQaUbCoE/PiliPlus/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/bggRGjQaUbCoE/PiliPlus/commits/?author=SXP-Simon">1</a></td>
     </tr>
     <tr>
       <td><a href="https://github.com/chthollyphile/folia-major"><img src="https://raw.githubusercontent.com/chthollyphile/folia-major/HEAD/build/icon-color.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;chthollyphile/<wbr><strong>folia-major</strong></a></td>
-      <td align="right">14.6k</td>
+      <td align="right">14.7k</td>
       <td align="right"><a href="https://github.com/chthollyphile/folia-major/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/chthollyphile/folia-major/commits/?author=SXP-Simon">1</a></td>
@@ -97,7 +97,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/Saramanda9988/LunaBox"><img src="https://raw.githubusercontent.com/Saramanda9988/LunaBox/HEAD/apps/desktop/darwin/appicon.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;Saramanda9988/<wbr><strong>LunaBox</strong></a></td>
-      <td align="right">411</td>
+      <td align="right">412</td>
       <td align="right"><a href="https://github.com/Saramanda9988/LunaBox/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">2</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/Saramanda9988/LunaBox/commits/?author=SXP-Simon">2</a></td>
@@ -118,7 +118,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/NickCharlie/astrbot_plugin_self_learning"><img src="https://raw.githubusercontent.com/NickCharlie/astrbot_plugin_self_learning/HEAD/logo.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;NickCharlie/<wbr><strong>astrbot_plugin_self_learning</strong></a></td>
-      <td align="right">474</td>
+      <td align="right">475</td>
       <td align="right"><a href="https://github.com/NickCharlie/astrbot_plugin_self_learning/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/NickCharlie/astrbot_plugin_self_learning/commits/?author=SXP-Simon">1</a></td>
@@ -167,14 +167,14 @@
     </tr>
     <tr>
       <td><a href="https://github.com/creamycake-anime/animeko-subs"><img src="https://avatars.githubusercontent.com/u/197281849?s=48&amp;v=4" width="20" height="20" align="absmiddle" alt=""> &nbsp;creamycake-anime/<wbr><strong>animeko-subs</strong></a></td>
-      <td align="right">104</td>
+      <td align="right">105</td>
       <td align="right"><a href="https://github.com/creamycake-anime/animeko-subs/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/creamycake-anime/animeko-subs/commits/?author=SXP-Simon">1</a></td>
     </tr>
     <tr>
       <td><a href="https://github.com/pingdotgg/t3code"><img src="https://raw.githubusercontent.com/pingdotgg/t3code/HEAD/apps/web/public/favicon-32x32.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;pingdotgg/<wbr><strong>t3code</strong></a></td>
-      <td align="right">102.5k</td>
+      <td align="right">103.4k</td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/pingdotgg/t3code/issues?q=is%3Aissue+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
