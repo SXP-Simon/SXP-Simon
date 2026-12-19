@@ -167,14 +167,14 @@
     </tr>
     <tr>
       <td><a href="https://github.com/creamycake-anime/animeko-subs"><img src="https://avatars.githubusercontent.com/u/197281849?s=48&amp;v=4" width="20" height="20" align="absmiddle" alt=""> &nbsp;creamycake-anime/<wbr><strong>animeko-subs</strong></a></td>
-      <td align="right">106</td>
+      <td align="right">108</td>
       <td align="right"><a href="https://github.com/creamycake-anime/animeko-subs/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/creamycake-anime/animeko-subs/commits/?author=SXP-Simon">1</a></td>
     </tr>
     <tr>
       <td><a href="https://github.com/pingdotgg/t3code"><img src="https://raw.githubusercontent.com/pingdotgg/t3code/HEAD/apps/web/public/favicon-32x32.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;pingdotgg/<wbr><strong>t3code</strong></a></td>
-      <td align="right">104.3k</td>
+      <td align="right">105.2k</td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/pingdotgg/t3code/issues?q=is%3Aissue+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
