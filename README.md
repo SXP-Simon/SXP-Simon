@@ -48,7 +48,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/open-ani/animeko"><img src="https://raw.githubusercontent.com/open-ani/animeko/HEAD/.github/assets/logo.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;open-ani/<wbr><strong>animeko</strong></a></td>
-      <td align="right">22.7k</td>
+      <td align="right">22.8k</td>
       <td align="right"><a href="https://github.com/open-ani/animeko/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right"><a href="https://github.com/open-ani/animeko/issues?q=is%3Aissue+author%3ASXP-Simon">10</a></td>
       <td align="right"><a href="https://github.com/open-ani/animeko/commits/?author=SXP-Simon">1</a></td>
@@ -62,14 +62,14 @@
     </tr>
     <tr>
       <td><a href="https://github.com/bggRGjQaUbCoE/PiliPlus"><img src="https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/HEAD/assets/images/logo/logo.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;bggRGjQaUbCoE/<wbr><strong>PiliPlus</strong></a></td>
-      <td align="right">22.4k</td>
+      <td align="right">22.5k</td>
       <td align="right"><a href="https://github.com/bggRGjQaUbCoE/PiliPlus/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/bggRGjQaUbCoE/PiliPlus/commits/?author=SXP-Simon">1</a></td>
     </tr>
     <tr>
       <td><a href="https://github.com/chthollyphile/folia-major"><img src="https://raw.githubusercontent.com/chthollyphile/folia-major/HEAD/build/icon-color.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;chthollyphile/<wbr><strong>folia-major</strong></a></td>
-      <td align="right">14.8k</td>
+      <td align="right">14.9k</td>
       <td align="right"><a href="https://github.com/chthollyphile/folia-major/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/chthollyphile/folia-major/commits/?author=SXP-Simon">1</a></td>
@@ -118,7 +118,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/NickCharlie/astrbot_plugin_self_learning"><img src="https://raw.githubusercontent.com/NickCharlie/astrbot_plugin_self_learning/HEAD/logo.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;NickCharlie/<wbr><strong>astrbot_plugin_self_learning</strong></a></td>
-      <td align="right">479</td>
+      <td align="right">480</td>
       <td align="right"><a href="https://github.com/NickCharlie/astrbot_plugin_self_learning/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/NickCharlie/astrbot_plugin_self_learning/commits/?author=SXP-Simon">1</a></td>
@@ -159,6 +159,13 @@
       <td align="right"><a href="https://github.com/AstrBotDevs/astrbot-t2i-service/commits/?author=SXP-Simon">2</a></td>
     </tr>
     <tr>
+      <td><a href="https://github.com/creamycake-anime/animeko-subs"><img src="https://avatars.githubusercontent.com/u/197281849?s=48&amp;v=4" width="20" height="20" align="absmiddle" alt=""> &nbsp;creamycake-anime/<wbr><strong>animeko-subs</strong></a></td>
+      <td align="right">111</td>
+      <td align="right"><a href="https://github.com/creamycake-anime/animeko-subs/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
+      <td align="right">0</td>
+      <td align="right"><a href="https://github.com/creamycake-anime/animeko-subs/commits/?author=SXP-Simon">1</a></td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/umbrae-lab/lunar"><img src="https://raw.githubusercontent.com/umbrae-lab/lunar/HEAD/apps/mobile/assets/images/favicon.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;umbrae-lab/<wbr><strong>lunar</strong></a></td>
       <td align="right">5</td>
       <td align="right"><a href="https://github.com/umbrae-lab/lunar/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">3</a></td>
@@ -166,15 +173,8 @@
       <td align="right"><a href="https://github.com/umbrae-lab/lunar/commits/?author=SXP-Simon">6</a></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/creamycake-anime/animeko-subs"><img src="https://avatars.githubusercontent.com/u/197281849?s=48&amp;v=4" width="20" height="20" align="absmiddle" alt=""> &nbsp;creamycake-anime/<wbr><strong>animeko-subs</strong></a></td>
-      <td align="right">110</td>
-      <td align="right"><a href="https://github.com/creamycake-anime/animeko-subs/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
-      <td align="right">0</td>
-      <td align="right"><a href="https://github.com/creamycake-anime/animeko-subs/commits/?author=SXP-Simon">1</a></td>
-    </tr>
-    <tr>
       <td><a href="https://github.com/pingdotgg/t3code"><img src="https://raw.githubusercontent.com/pingdotgg/t3code/HEAD/apps/web/public/favicon-32x32.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;pingdotgg/<wbr><strong>t3code</strong></a></td>
-      <td align="right">108.2k</td>
+      <td align="right">109.3k</td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/pingdotgg/t3code/issues?q=is%3Aissue+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
