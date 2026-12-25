@@ -76,7 +76,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/NeverENG/SeekMemory"><img src="https://avatars.githubusercontent.com/u/272411924?s=48&amp;u=1190e14bf6dccdf7af0782f77d8aa2a8e741c1f6&amp;v=4" width="20" height="20" align="absmiddle" alt=""> &nbsp;NeverENG/<wbr><strong>SeekMemory</strong></a></td>
-      <td align="right">104</td>
+      <td align="right">103</td>
       <td align="right"><a href="https://github.com/NeverENG/SeekMemory/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right"><a href="https://github.com/NeverENG/SeekMemory/issues?q=is%3Aissue+author%3ASXP-Simon">1</a></td>
       <td align="right"><a href="https://github.com/NeverENG/SeekMemory/commits/?author=SXP-Simon">28</a></td>
@@ -97,14 +97,14 @@
     </tr>
     <tr>
       <td><a href="https://github.com/Saramanda9988/LunaBox"><img src="https://raw.githubusercontent.com/Saramanda9988/LunaBox/HEAD/apps/desktop/darwin/appicon.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;Saramanda9988/<wbr><strong>LunaBox</strong></a></td>
-      <td align="right">417</td>
+      <td align="right">418</td>
       <td align="right"><a href="https://github.com/Saramanda9988/LunaBox/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">2</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/Saramanda9988/LunaBox/commits/?author=SXP-Simon">2</a></td>
     </tr>
     <tr>
       <td><a href="https://github.com/reactjs/zh-hans.react.dev"><img src="https://raw.githubusercontent.com/reactjs/zh-hans.react.dev/HEAD/public/favicon-32x32.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;reactjs/<wbr><strong>zh-hans.react.dev</strong></a></td>
-      <td align="right">996</td>
+      <td align="right">997</td>
       <td align="right"><a href="https://github.com/reactjs/zh-hans.react.dev/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/reactjs/zh-hans.react.dev/commits/?author=SXP-Simon">1</a></td>
@@ -174,7 +174,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/pingdotgg/t3code"><img src="https://raw.githubusercontent.com/pingdotgg/t3code/HEAD/apps/web/public/favicon-32x32.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;pingdotgg/<wbr><strong>t3code</strong></a></td>
-      <td align="right">110.3k</td>
+      <td align="right">111.5k</td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/pingdotgg/t3code/issues?q=is%3Aissue+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
