@@ -48,7 +48,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/open-ani/animeko"><img src="https://raw.githubusercontent.com/open-ani/animeko/HEAD/.github/assets/logo.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;open-ani/<wbr><strong>animeko</strong></a></td>
-      <td align="right">22.8k</td>
+      <td align="right">22.9k</td>
       <td align="right"><a href="https://github.com/open-ani/animeko/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right"><a href="https://github.com/open-ani/animeko/issues?q=is%3Aissue+author%3ASXP-Simon">10</a></td>
       <td align="right"><a href="https://github.com/open-ani/animeko/commits/?author=SXP-Simon">1</a></td>
@@ -62,14 +62,14 @@
     </tr>
     <tr>
       <td><a href="https://github.com/bggRGjQaUbCoE/PiliPlus"><img src="https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/HEAD/assets/images/logo/logo.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;bggRGjQaUbCoE/<wbr><strong>PiliPlus</strong></a></td>
-      <td align="right">22.6k</td>
+      <td align="right">22.7k</td>
       <td align="right"><a href="https://github.com/bggRGjQaUbCoE/PiliPlus/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/bggRGjQaUbCoE/PiliPlus/commits/?author=SXP-Simon">1</a></td>
     </tr>
     <tr>
       <td><a href="https://github.com/chthollyphile/folia-major"><img src="https://raw.githubusercontent.com/chthollyphile/folia-major/HEAD/build/icon-color.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;chthollyphile/<wbr><strong>folia-major</strong></a></td>
-      <td align="right">14.9k</td>
+      <td align="right">15.0k</td>
       <td align="right"><a href="https://github.com/chthollyphile/folia-major/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/chthollyphile/folia-major/commits/?author=SXP-Simon">1</a></td>
@@ -174,7 +174,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/pingdotgg/t3code"><img src="https://raw.githubusercontent.com/pingdotgg/t3code/HEAD/apps/web/public/favicon-32x32.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;pingdotgg/<wbr><strong>t3code</strong></a></td>
-      <td align="right">111.5k</td>
+      <td align="right">112.7k</td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/pingdotgg/t3code/issues?q=is%3Aissue+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>

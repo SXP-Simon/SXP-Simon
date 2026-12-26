@@ -49,6 +49,6 @@
   </g>
   <path class="rule" d="M19 126H311"/>
   <text x="19" y="163" class="name">Panache</text>
-  <text id="release" class="version" x="310" y="161">v1.30.0</text>
+  <text id="release" class="version" x="310" y="161">v1.30.1</text>
   <text x="20" y="189" class="note">Handwriting engine</text>
 </svg>
