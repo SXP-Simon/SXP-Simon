@@ -76,7 +76,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/NeverENG/SeekMemory"><img src="https://avatars.githubusercontent.com/u/272411924?s=48&amp;u=1190e14bf6dccdf7af0782f77d8aa2a8e741c1f6&amp;v=4" width="20" height="20" align="absmiddle" alt=""> &nbsp;NeverENG/<wbr><strong>SeekMemory</strong></a></td>
-      <td align="right">103</td>
+      <td align="right">104</td>
       <td align="right"><a href="https://github.com/NeverENG/SeekMemory/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right"><a href="https://github.com/NeverENG/SeekMemory/issues?q=is%3Aissue+author%3ASXP-Simon">1</a></td>
       <td align="right"><a href="https://github.com/NeverENG/SeekMemory/commits/?author=SXP-Simon">28</a></td>
@@ -97,7 +97,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/Saramanda9988/LunaBox"><img src="https://raw.githubusercontent.com/Saramanda9988/LunaBox/HEAD/apps/desktop/darwin/appicon.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;Saramanda9988/<wbr><strong>LunaBox</strong></a></td>
-      <td align="right">420</td>
+      <td align="right">422</td>
       <td align="right"><a href="https://github.com/Saramanda9988/LunaBox/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">2</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/Saramanda9988/LunaBox/commits/?author=SXP-Simon">2</a></td>
@@ -118,7 +118,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/NickCharlie/astrbot_plugin_self_learning"><img src="https://raw.githubusercontent.com/NickCharlie/astrbot_plugin_self_learning/HEAD/logo.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;NickCharlie/<wbr><strong>astrbot_plugin_self_learning</strong></a></td>
-      <td align="right">483</td>
+      <td align="right">482</td>
       <td align="right"><a href="https://github.com/NickCharlie/astrbot_plugin_self_learning/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/NickCharlie/astrbot_plugin_self_learning/commits/?author=SXP-Simon">1</a></td>
@@ -159,6 +159,13 @@
       <td align="right"><a href="https://github.com/AstrBotDevs/astrbot-t2i-service/commits/?author=SXP-Simon">2</a></td>
     </tr>
     <tr>
+      <td><a href="https://github.com/umbrae-lab/lunar"><img src="https://raw.githubusercontent.com/umbrae-lab/lunar/HEAD/apps/mobile/assets/images/favicon.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;umbrae-lab/<wbr><strong>lunar</strong></a></td>
+      <td align="right">6</td>
+      <td align="right"><a href="https://github.com/umbrae-lab/lunar/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">3</a></td>
+      <td align="right"><a href="https://github.com/umbrae-lab/lunar/issues?q=is%3Aissue+author%3ASXP-Simon">7</a></td>
+      <td align="right"><a href="https://github.com/umbrae-lab/lunar/commits/?author=SXP-Simon">6</a></td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/creamycake-anime/animeko-subs"><img src="https://avatars.githubusercontent.com/u/197281849?s=48&amp;v=4" width="20" height="20" align="absmiddle" alt=""> &nbsp;creamycake-anime/<wbr><strong>animeko-subs</strong></a></td>
       <td align="right">113</td>
       <td align="right"><a href="https://github.com/creamycake-anime/animeko-subs/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
@@ -166,15 +173,8 @@
       <td align="right"><a href="https://github.com/creamycake-anime/animeko-subs/commits/?author=SXP-Simon">1</a></td>
     </tr>
     <tr>
-      <td><a href="https://github.com/umbrae-lab/lunar"><img src="https://raw.githubusercontent.com/umbrae-lab/lunar/HEAD/apps/mobile/assets/images/favicon.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;umbrae-lab/<wbr><strong>lunar</strong></a></td>
-      <td align="right">5</td>
-      <td align="right"><a href="https://github.com/umbrae-lab/lunar/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">3</a></td>
-      <td align="right"><a href="https://github.com/umbrae-lab/lunar/issues?q=is%3Aissue+author%3ASXP-Simon">7</a></td>
-      <td align="right"><a href="https://github.com/umbrae-lab/lunar/commits/?author=SXP-Simon">6</a></td>
-    </tr>
-    <tr>
       <td><a href="https://github.com/pingdotgg/t3code"><img src="https://raw.githubusercontent.com/pingdotgg/t3code/HEAD/apps/web/public/favicon-32x32.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;pingdotgg/<wbr><strong>t3code</strong></a></td>
-      <td align="right">116.2k</td>
+      <td align="right">117.7k</td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/pingdotgg/t3code/issues?q=is%3Aissue+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
