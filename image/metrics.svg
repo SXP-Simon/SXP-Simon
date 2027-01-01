@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 660 200" role="img" aria-labelledby="title desc">
   <title id="title">Helian Nuits · GitHub</title>
-  <desc id="desc">1,952 stars on original public repositories, 63 recent public repositories contributed to, 744 PRs opened, 59 PRs reviewed for others, 101 issues opened and 243 active days in the last 365 days.</desc>
+  <desc id="desc">1,954 stars on original public repositories, 63 recent public repositories contributed to, 744 PRs opened, 59 PRs reviewed for others, 101 issues opened and 243 active days in the last 365 days.</desc>
   <style>
     text { fill: #243553; font-family: "Times New Roman", "Liberation Serif", serif; text-anchor: middle }
     .figure { font-size: 45px; letter-spacing: -1px }
@@ -49,7 +49,7 @@
     <g transform="translate(-43 -45) scale(.52)"><use xlink:href="#star" class="blue"/></g>
     <circle cx="52" cy="42" r="1.8" class="accent"/>
     <circle cx="-52" cy="-33" r="1.4" class="blue"/>
-    <text y="13" class="figure">1,952</text>
+    <text y="13" class="figure">1,954</text>
     <text y="94" class="caption">Stars received</text>
   </g>
   <g transform="translate(558 86)">
