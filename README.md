@@ -62,7 +62,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/bggRGjQaUbCoE/PiliPlus"><img src="https://raw.githubusercontent.com/bggRGjQaUbCoE/PiliPlus/HEAD/assets/images/logo/logo.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;bggRGjQaUbCoE/<wbr><strong>PiliPlus</strong></a></td>
-      <td align="right">23.0k</td>
+      <td align="right">23.1k</td>
       <td align="right"><a href="https://github.com/bggRGjQaUbCoE/PiliPlus/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/bggRGjQaUbCoE/PiliPlus/commits/?author=SXP-Simon">1</a></td>
@@ -82,6 +82,13 @@
       <td align="right"><a href="https://github.com/NeverENG/SeekMemory/commits/?author=SXP-Simon">28</a></td>
     </tr>
     <tr>
+      <td><a href="https://github.com/umbrae-lab/shiori"><img src="https://avatars.githubusercontent.com/u/256028122?s=48&amp;v=4" width="20" height="20" align="absmiddle" alt=""> &nbsp;umbrae-lab/<wbr><strong>shiori</strong></a></td>
+      <td align="right">8</td>
+      <td align="right"><a href="https://github.com/umbrae-lab/shiori/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">15</a></td>
+      <td align="right"><a href="https://github.com/umbrae-lab/shiori/issues?q=is%3Aissue+author%3ASXP-Simon">2</a></td>
+      <td align="right"><a href="https://github.com/umbrae-lab/shiori/commits/?author=SXP-Simon">371</a></td>
+    </tr>
+    <tr>
       <td><a href="https://github.com/hust-open-atom-club/open-source-deadlines"><img src="https://raw.githubusercontent.com/hust-open-atom-club/open-source-deadlines/HEAD/app/favicon.ico" width="20" height="20" align="absmiddle" alt=""> &nbsp;hust-open-atom-club/<wbr><strong>open-source-deadlines</strong></a></td>
       <td align="right">81</td>
       <td align="right"><a href="https://github.com/hust-open-atom-club/open-source-deadlines/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">3</a></td>
@@ -97,7 +104,7 @@
     </tr>
     <tr>
       <td><a href="https://github.com/Saramanda9988/LunaBox"><img src="https://raw.githubusercontent.com/Saramanda9988/LunaBox/HEAD/apps/desktop/darwin/appicon.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;Saramanda9988/<wbr><strong>LunaBox</strong></a></td>
-      <td align="right">423</td>
+      <td align="right">424</td>
       <td align="right"><a href="https://github.com/Saramanda9988/LunaBox/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">2</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/Saramanda9988/LunaBox/commits/?author=SXP-Simon">2</a></td>
@@ -171,13 +178,6 @@
       <td align="right"><a href="https://github.com/creamycake-anime/animeko-subs/pulls?q=is%3Apr+is%3Amerged+author%3ASXP-Simon">1</a></td>
       <td align="right">0</td>
       <td align="right"><a href="https://github.com/creamycake-anime/animeko-subs/commits/?author=SXP-Simon">1</a></td>
-    </tr>
-    <tr>
-      <td><a href="https://github.com/pingdotgg/t3code"><img src="https://raw.githubusercontent.com/pingdotgg/t3code/HEAD/apps/web/public/favicon-32x32.png" width="20" height="20" align="absmiddle" alt=""> &nbsp;pingdotgg/<wbr><strong>t3code</strong></a></td>
-      <td align="right">119.9k</td>
-      <td align="right">0</td>
-      <td align="right"><a href="https://github.com/pingdotgg/t3code/issues?q=is%3Aissue+author%3ASXP-Simon">1</a></td>
-      <td align="right">0</td>
     </tr>
     <!-- contributions:end -->
   </tbody>
